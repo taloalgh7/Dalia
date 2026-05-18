@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عالم القهوة</title>
+    
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .offer-banner {
+            background-color: #d35400;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="main-menu">
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#types">أنواع القهوة</a></li>
+                <li><a href="#gallery">الصور</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="offer-banner" id="offerText">
+        خصم 20% على جميع أنواع القهوة المختصة اليوم!
+    </div>
+
+    <main>
+        <section id="home">
+            <h1 style="color: #5c4033; font-size: 45px; text-align: center;">مرحباً بك في عالم القهوة</h1>
+            
+            <p class="intro-text">
+                القهوة ليست مجرد مشروب، بل هي لغة عالمية تجمع الثقافات. اكتشف معنا أفضل المذاقات.
+            </p>
+            
+            <div style="text-align: center; margin: 20px;">
+                <button id="actionBtn" class="interactive-btn">اضغط للحصول على كود الخصم</button>
+            </div>
+        </section>
+
+        <section id="types" class="coffee-types-section">
+    <h2 class="section-title">أشهر أنواع القهوة</h2>
+    
+    <div class="types-grid">
+        
+        <div class="type-card">
+            <h3>☕ إسبريسو</h3>
+            <p>أساس معظم مشروبات القهوة، مركزة وقوية جداً، وتُحضر بضغط الماء الساخن عبر حبوب البن المطحونة ناعماً.</p>
+        </div>
+        
+        <div class="type-card">
+            <h3>🥛 كابتشينو</h3>
+            <p>مزيج كلاسيكي متساوٍ من الإسبريسو، الحليب المبخر، ورغوة الحليب الكثيفة. مثالية لمحبي القوام الكريمي.</p>
+        </div>
+        
+        <div class="type-card">
+            <h3>🧊 أمريكانو</h3>
+            <p>تتكون من جرعة إسبريسو يُضاف إليها الماء الساخن، وتتميز بطعم غني ومخفف لمن لا يفضلون قوة الإسبريسو.</p>
+        </div>
+        
+        <div class="type-card">
+            <h3>🎨 لاتيه</h3>
+            <p>تشبه الكابتشينو ولكن بكمية حليب مبخر أكثر ورغوة أقل، وتُعد اللوحة الفنية الأفضل لرسومات القهوة (Latte Art).</p>
+        </div>
+        
+    </div>
+</section>
+
+        <section id="gallery" class="gallery-section">
+            <h2 class="section-title">من مقهانا المختص</h2>
+            
+            <div class="images-container">
+                <div class="gallery-card">
+                    <img src="image_1.jpg" alt="كوب قهوة مختصة إيطالية" class="coffee-img">
+                    <div class="img-overlay">إسبريسو غني</div>
+                </div>
+                
+                <div class="gallery-card">
+                    <img src="image_2.webp" alt="حبوب قهوة فاخرة وآلة طحن" class="coffee-img">
+                    <div class="img-overlay">حبوب مختصة</div>
+                </div>
+                
+                <div class="gallery-card">
+                    <img src="image_3.jpg" alt="ركن القهوة المريح والمشمس" class="coffee-img">
+                    <div class="img-overlay">أجواء مريحة</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
